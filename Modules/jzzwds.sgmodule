@@ -1,0 +1,10 @@
+#!url=http://script.hub/file/_start_/https://raw.githubusercontent.com/chxm1023/Rewrite/main/jzzwds.js/_end_/jzzwds.sgmodule?type=qx-rewrite&target=shadowrocket-module&del=true
+#!name=jzzwds
+#!desc=jzzwds
+
+[Script]
+jzzwds = type=http-response, pattern=^https?:\/\/zwpp\.wzbz123\.com\/api\/.+\/user\/getzwvipinfo, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/jzzwds.js, requires-body=true, max-size=-1, timeout=60
+
+[MITM]
+hostname = %APPEND% zwpp.wzbz123.com
+

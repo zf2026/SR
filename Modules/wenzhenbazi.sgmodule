@@ -1,0 +1,10 @@
+#!url=http://script.hub/file/_start_/https://raw.githubusercontent.com/chxm1023/Rewrite/main/wenzhenbazi.js/_end_/wenzhenbazi.sgmodule?type=qx-rewrite&target=shadowrocket-module&del=true&jqEnabled=true
+#!name=wenzhenbazi
+#!desc=wenzhenbazi
+
+[Script]
+wenzhenbazi = type=http-response, pattern=^https?:\/\/bzpp3\.iwzbz\.com\/api\/.+\/user\/getvipinfo, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/wenzhenbazi.js, requires-body=true, max-size=-1, timeout=60
+
+[MITM]
+hostname = %APPEND% bzpp3.iwzbz.com
+

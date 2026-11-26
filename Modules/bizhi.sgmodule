@@ -1,0 +1,10 @@
+#!url=http://script.hub/file/_start_/https://raw.githubusercontent.com/Yu9191/Rewrite/main/itunes/bizhi.js/_end_/bizhi.sgmodule?type=qx-rewrite&target=shadowrocket-module&del=true&jqEnabled=true
+#!name=bizhi
+#!desc=bizhi
+
+[Script]
+bizhi = type=http-response, pattern=^https:\/\/buy\.itunes\.apple\.com\/verifyReceipt, script-path=https://raw.githubusercontent.com/Yu9191/Rewrite/main/itunes/bizhi.js, requires-body=true, max-size=-1, timeout=60
+
+[MITM]
+hostname = %APPEND% buy.itunes.apple.com
+

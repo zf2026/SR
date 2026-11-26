@@ -1,0 +1,10 @@
+#!url=http://script.hub/file/_start_/https://raw.githubusercontent.com/chxm1023/Rewrite/main/wannianli.js/_end_/wannianli.sgmodule?type=qx-rewrite&target=shadowrocket-module&del=true
+#!name=wannianli
+#!desc=wannianli
+
+[Script]
+wannianli = type=http-response, pattern=^https?:\/\/.*\.jiemengjia\.com\/(member\/(member_info|pay_verify_new|create_order)|dialogue\/adspace), script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/wannianli.js, requires-body=true, max-size=-1, timeout=60
+
+[MITM]
+hostname = %APPEND% *.jiemengjia.com
+

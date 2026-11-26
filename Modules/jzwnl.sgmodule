@@ -1,0 +1,10 @@
+#!url=http://script.hub/file/_start_/https://raw.githubusercontent.com/chxm1023/Rewrite/main/jzwnl.js/_end_/jzwnl.sgmodule?type=qx-rewrite&target=shadowrocket-module&del=true&jqEnabled=true
+#!name=jzwnl
+#!desc=jzwnl
+
+[Script]
+jzwnl = type=http-response, pattern=^https?:\/\/calendarsrv\.iwzwh\.com\/api\/.+\/user\/getvipinfo, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/jzwnl.js, requires-body=true, max-size=-1, timeout=60
+
+[MITM]
+hostname = %APPEND% calendarsrv.iwzwh.com
+

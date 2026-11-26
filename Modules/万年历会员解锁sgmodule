@@ -1,0 +1,17 @@
+#!url=http://script.hub/file/_start_/https://ddgksf2013.top/scripts/wannianli.vip.js/_end_/wannianli.vip.sgmodule?type=qx-rewrite&n=%E4%B8%87%E5%B9%B4%E5%8E%86%E4%BC%9A%E5%91%98%E8%A7%A3%E9%94%81%40ddgksf2013+%E8%A7%A3%E9%94%81%E4%B8%87%E5%B9%B4%E5%8E%86%E4%BC%9A%E5%91%98&headers=User-Agent:surge&del=true&jqEnabled=true&target=shadowrocket-module&category=ddgksf2013
+#!name=万年历会员解锁@ddgksf2013
+#!desc=解锁万年历会员
+#!category=ddgksf2013
+
+[Rule]
+DOMAIN,ad.51wnl-cq.com,REJECT
+DOMAIN,adn.51wnl-cq.com,REJECT
+
+[Script]
+wannianli.vip = type=http-response, pattern=^https?:\/\/r\.51wnl-cq\.com\/api\/Member\/IsMember, script-path=https://ddgksf2013.top/scripts/wannianli.vip.js, requires-body=true, max-size=-1, timeout=60
+
+wannianli.vip = type=http-response, pattern=https://r.51wnl-cq\.com\/Api\/User\/GetExtInfo, script-path=https://ddgksf2013.top/scripts/wannianli.vip.js, requires-body=true, max-size=-1, timeout=60
+
+[MITM]
+hostname = %APPEND% r.51wnl-cq.com
+
